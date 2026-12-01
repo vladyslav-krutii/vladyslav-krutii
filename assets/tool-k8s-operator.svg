@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="28" viewBox="0 0 192 28" role="img" aria-label="Kubernetes Operator">
+<rect x="0.75" y="0.75" width="190.5" height="26.5" rx="13.25" fill="#0f1714" stroke="#6ea8ff" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(14 6.0)" fill="none" stroke="#6ea8ff" stroke-width="1.6"><circle cx="8" cy="8" r="6.5"/><circle cx="8" cy="8" r="2" fill="#6ea8ff"/><path d="M8 1.5 V6 M8 10 V14.5 M1.5 8 H6 M10 8 H14.5 M3.4 3.4 L6.6 6.6 M9.4 9.4 L12.6 12.6 M12.6 3.4 L9.4 6.6 M6.6 9.4 L3.4 12.6"/></g>
+<text x="39" y="18.32" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#e6edf3" textLength="136.8" lengthAdjust="spacingAndGlyphs">Kubernetes Operator</text>
+</svg>
