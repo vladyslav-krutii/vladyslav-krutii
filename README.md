@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/vladyslav-krutii-598b64356/"><img src="assets/badge-linkedin.svg" height="34" alt="LinkedIn"/></a>
   <img src="assets/badge-kse.svg" height="34" alt="Kyiv School of Economics"/>
   <img src="assets/badge-ctf.svg" height="34" alt="CTF team KSE_CS1"/>
-  <img src="assets/badge-open.svg" height="34" alt="Open to internships and jobs"/>
+  <img src="assets/badge-open-to-work.svg" height="34" alt="Open to internships and jobs"/>
 </p>
 
 ---
