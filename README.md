@@ -22,7 +22,7 @@ study:     BSc Cybersecurity @ Kyiv School of Economics · 2nd year
 role:      Frontend engineer (dev & security) @ KSE Institutional Development Lab
 prev:      Frontend developer @ KSE Political Studies Club (polithurtok.com.ua)
 ctf_team:  KSE_CS1 · web, attack & defense · previously Gepard
-highlight: Haruul Zangi CTF 2026 Grand Final · Attack & Defense · 10th place · Mongolia 🇲🇳
+highlight: Haruul Zangi CTF 2026 Grand Final · A&D · 10th place · Mongolia 🇲🇳
 finals:    Ukrainian CTF Championship
 interests: [web security, DevSecOps, Kubernetes security, AI agents]
 languages: Ukrainian (native), English (working)
