@@ -64,8 +64,9 @@ the scanner API, the Kubernetes operator that runs it as a custom resource, and 
 ### `> stack --list`
 
 <p align="center">
-  <img src="assets/icons-stack-dev.svg" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Python, FastAPI, Django, Go, Git, Vercel"/><br/>
-  <img src="assets/icons-stack-infra.svg" alt="Linux, Kali Linux, Bash, PowerShell, Docker, Kubernetes, GitHub Actions, nginx, PostgreSQL, Prometheus, Grafana"/>
+  <img src="assets/icons-row1.svg" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Python, FastAPI"/><br/>
+  <img src="assets/icons-row2.svg" alt="Django, Go, Git, Vercel, Linux, Kali Linux, Bash, PowerShell"/><br/>
+  <img src="assets/icons-row3.svg" alt="Docker, Kubernetes, GitHub Actions, nginx, PostgreSQL, Prometheus, Grafana"/>
 </p>
 
 <p align="center">
