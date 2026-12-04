@@ -64,14 +64,16 @@ the scanner API, the Kubernetes operator that runs it as a custom resource, and 
 ### `> stack --list`
 
 <p align="center">
-  <img src="assets/icons-dev.svg" alt="TypeScript, React, Next.js, Tailwind CSS, Vercel, Python, Go, Git"/><br/>
-  <img src="assets/icons-devsecops.svg" alt="Linux, Docker, Kubernetes, GitHub Actions, Grafana"/>
+  <img src="assets/icons-stack-dev.svg" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Python, FastAPI, Django, Go, Git, Vercel"/><br/>
+  <img src="assets/icons-stack-infra.svg" alt="Linux, Kali Linux, Bash, PowerShell, Docker, Kubernetes, GitHub Actions, nginx, PostgreSQL, Prometheus, Grafana"/>
 </p>
 
 <p align="center">
   <img src="assets/tool-owasp.svg" height="28" alt="OWASP Top 10"/>
   <img src="assets/tool-burp.svg" height="28" alt="Burp Suite"/>
   <img src="assets/tool-wireshark.svg" height="28" alt="Wireshark"/>
+  <img src="assets/tool-ida.svg" height="28" alt="IDA Pro"/>
+  <img src="assets/tool-pwntools.svg" height="28" alt="pwntools"/>
   <img src="assets/tool-semgrep.svg" height="28" alt="Semgrep"/>
   <img src="assets/tool-trivy.svg" height="28" alt="Trivy"/>
 <br/>
