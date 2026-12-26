@@ -1,4 +1,4 @@
-<img src="assets/banner-header.svg" width="100%" alt="Vladyslav Krutii: cybersecurity, AppSec, DevSecOps"/>
+<img src="assets/banner-top.svg" width="100%" alt="Vladyslav Krutii: cybersecurity, pentesting, DevSecOps"/>
 
 <p align="center">
   <img src="assets/typing.svg" alt="Typing SVG" />
@@ -8,7 +8,6 @@
   <a href="https://www.linkedin.com/in/vladyslav-krutii-598b64356/"><img src="assets/badge-linkedin.svg" height="34" alt="LinkedIn"/></a>
   <img src="assets/badge-kse.svg" height="34" alt="Kyiv School of Economics"/>
   <img src="assets/badge-ctf.svg" height="34" alt="CTF team KSE_CS1"/>
-  <img src="assets/badge-open-to-work.svg" height="34" alt="Open to internships and jobs"/>
 </p>
 
 ---
